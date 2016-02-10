@@ -20,7 +20,3 @@ In the command prompt in the nodecg directory, type in:
     npm install -g bower
     bower install
 Then restart nodecg.
-
-## Some other problem
-
-Try joining the [NodeCG Gitter chat](https://gitter.im/nodecg/nodecg). Someone there might be able to help you install NodeCG and get it running.
