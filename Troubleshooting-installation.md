@@ -20,3 +20,9 @@ In the command prompt in the nodecg directory, type in:
     npm install -g bower
     bower install
 Then restart nodecg.
+
+## Nothing shows up in OBS after I imported scenes.xconfig
+
+1. Make sure you have [CLR Browser](https://obsproject.com/forum/resources/clr-browser-source-plugin.22/) installed. 
+2. The graphics may not show up until you update on the dashboard with some text.
+3. If updating doesn't make them show up, check the video resolution in OBS. The scene collection is made for 1920x1080 so if yours is smaller than that either up your resolution to 1080p or just use Edit Scene to make everything fit.
